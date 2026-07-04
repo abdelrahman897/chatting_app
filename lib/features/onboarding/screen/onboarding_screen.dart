@@ -8,7 +8,9 @@ class OnboardingScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: Text(AppStrings.appTitle, style: context.textTheme.headlineMedium),
+      child: Text(AppStrings.appTitle, style: context.textTheme.headlineMedium?.copyWith(
+        fontWeight: FontWeight.bold,
+      )),
     );
   }
 }
