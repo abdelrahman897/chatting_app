@@ -1,0 +1,11 @@
+import 'package:flutter/material.dart';
+import 'package:chatting_app/core/gen/assets.gen.dart';
+
+class EmptyStateWidget extends StatelessWidget {
+  const EmptyStateWidget({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(child: Assets.animations.emptyList.lottie());
+  }
+}

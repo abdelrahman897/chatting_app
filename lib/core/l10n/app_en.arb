@@ -1,0 +1,180 @@
+{
+  "@@locale": "en",
+
+
+"fullNameTitle":"Your full name",
+"@fullNameTitle":{},
+"emailTitle":"Your E-mail",
+"@emailTitle":{},
+"passwordTitle":"Your password",
+"@passwordTitle":{},
+"mobileNumberTitle":"Your mobile number",
+"@mobileNumberTitle":{},
+
+"tryAgain":"Try Again",
+"@tryAgain":{},
+  "home":"Home",
+  "@home":{},
+  "profile":"Profile",
+  "@profile":{},
+  "skip": "Skip",
+  "@skip": {
+    "description": "Button label to skip the onboarding flow"
+  },
+
+  "next": "Next",
+  "@next": {
+    "description": "Button label to go to the next onboarding step"
+  },
+
+  "prev": "Prev",
+  "@prev": {
+    "description": "Button label to go to the previous onboarding step"
+  },
+"language" : "Language",
+"@language" : {},
+"theme" : "Theme",
+"@theme" : {},
+"english": "English",
+"@english": {},
+  "arabic": "Arabic",
+  "@arabic": {},
+  "light": "Light",
+  "@light": {},
+  "dark": "Dark",
+  "@dark": {},
+  "loginSubTitle": "Please sign in with your mail",
+  "@loginSubTitle": {
+    "description": "Login screen subtitle instructing users to sign in"
+  },
+
+  "email": "E-mail Address",
+  "@email": {
+    "description": "Label for the email input field"
+  },
+  "notFound":"Image Not Found",
+  "@notFound":{},
+  "emailHint": "Enter your email",
+  "@emailHint": {
+    "description": "Placeholder text inside the email input field"
+  }, 
+  "newPassword": "New Password",
+  "@newPassword": {},
+  "newPasswordHint": "Enter Your New Password",
+  "@newPasswordHint": {},
+  "password": "Password",
+  "@password": {
+    "description": "Label for the password input field"
+  },
+  "enter": "Enter",
+  "@enter": {},
+  "resetCode": "Reset Code",
+  "@resetCode": {},
+  "resetCodeHint": "Enter Your Code",
+  "@resetCodeHint": {},
+"titleWelcome" : "Welcome Back ✨",
+"@titleWelcome" : {},
+"signUpWithGoogle": "Sign up with Google",
+"@signUpWithGoogle": {},
+  "passwordHint": "Enter your password",
+  "@passwordHint": {
+    "description": "Placeholder text inside the password input field"
+  },
+
+  "rePassword": "Re-Password",
+  "@rePassword": {
+    "description": "Label for the re-enter password input field during registration"
+  },
+
+  "rePasswordHint": "Enter password again",
+  "@rePasswordHint": {
+    "description": "Placeholder text inside the re-enter password input field"
+  },
+
+  "confirmPassword": "Confirm Your Password",
+  "@confirmPassword": {
+    "description": "Label or title for the confirm password step or field"
+  },
+
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Link or button label to initiate the forgot password flow"
+  },
+
+  "resetPassword": "Reset Password",
+  "@resetPassword": {
+    "description": "Button label to submit the password reset request"
+  },
+
+  "login": "Login",
+  "@login": {
+    "description": "Button label for the login action"
+  },
+
+  "signup": "Sign Up",
+  "@signup": {
+    "description": "Button label for the sign up / registration action"
+  },
+
+  "fullName": "Full Name",
+  "@fullName": {
+    "description": "Label for the full name input field during registration"
+  },
+
+  "fullNameHint": "Enter your name",
+  "@fullNameHint": {
+    "description": "Placeholder text inside the full name input field"
+  },
+
+  "phoneNumber": "Mobile Number",
+  "@phoneNumber": {
+    "description": "Label for the phone number input field"
+  },
+
+  "phoneNumberHint": "Enter your mobile number",
+  "@phoneNumberHint": {
+    "description": "Placeholder text inside the mobile number input field"
+  },
+  "or": "OR",
+  "@or": {
+    "description": "Divider label between login options, e.g. between form and Google login"
+  },
+
+  "loginWithGoogle": "Login with Google",
+  "@loginWithGoogle": {
+    "description": "Button label for Google OAuth login"
+  },
+
+  "doNotHaveAccount": "Don't have an account? ",
+  "@doNotHaveAccount": {
+    "description": "Prompt text shown on login screen for new users, followed by a signup link"
+  },
+
+  "alreadyHaveAccount": "Already have an account?",
+  "@alreadyHaveAccount": {
+    "description": "Prompt text shown on signup screen for existing users, followed by a login link"
+  },
+
+  "verifyEmail": "Verify Email",
+  "@verifyEmail": {
+    "description": "Title or button label for the email verification screen"
+  },
+  "verifyEmailDescription": "We emailed you the six-digit code to {email}",
+  "@verifyEmailDescription": {
+    "description": "Description on the verify email screen showing where the code was sent",
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "description": "The email address the verification code was sent to"
+      }
+    }
+  },
+"description":"Description",
+"@description":{},
+"readMore":"Read More",
+"@readMore":{},
+"readLess":"Read Less",
+"@readLess":{},
+"updateProfile": "Update Your Profile",
+"@updateProfile": {}
+}
