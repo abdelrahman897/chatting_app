@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:chatting_app/core/extensions/theme_extension.dart';
 import 'package:chatting_app/core/resources/font_manager.dart';
+import 'package:flutter/material.dart';
 
 class CustomTextButton extends StatelessWidget {
   final VoidCallback? onPressed;
@@ -20,8 +20,8 @@ class CustomTextButton extends StatelessWidget {
       child: Text(
         title,
         style: TextStyle(
-          fontSize: FontSize.s16,
-          fontWeight: FontWeight.bold,
+          fontSize: FontSize.s18,
+          fontWeight: FontWeight.w500,
           color: colorText ?? context.customColorScheme.secondaryText,
         ),
       ),

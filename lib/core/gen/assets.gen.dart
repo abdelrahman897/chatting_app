@@ -76,6 +76,10 @@ class $AssetsIconsGen {
   /// File path: assets/icons/google_icn.svg
   SvgGenImage get googleIcn => const SvgGenImage('assets/icons/google_icn.svg');
 
+  /// File path: assets/icons/heart_filled_icn.svg
+  SvgGenImage get heartFilledIcn =>
+      const SvgGenImage('assets/icons/heart_filled_icn.svg');
+
   /// File path: assets/icons/heart_icn.svg
   SvgGenImage get heartIcn => const SvgGenImage('assets/icons/heart_icn.svg');
 
@@ -134,6 +138,7 @@ class $AssetsIconsGen {
     emailIcn,
     errorIcn,
     googleIcn,
+    heartFilledIcn,
     heartIcn,
     homeIcn,
     lightModeIcn,
@@ -159,9 +164,17 @@ class $AssetsImagesGen {
   AssetGenImage get chattingAppLogoImg =>
       const AssetGenImage('assets/images/chatting_app_logo_img.png');
 
+  /// File path: assets/images/dark_onboarding_background_img.png
+  AssetGenImage get darkOnboardingBackgroundImg =>
+      const AssetGenImage('assets/images/dark_onboarding_background_img.png');
+
   /// File path: assets/images/dark_splash_background_img.png
   AssetGenImage get darkSplashBackgroundImg =>
       const AssetGenImage('assets/images/dark_splash_background_img.png');
+
+  /// File path: assets/images/light_onboarding_background_img.png
+  AssetGenImage get lightOnboardingBackgroundImg =>
+      const AssetGenImage('assets/images/light_onboarding_background_img.png');
 
   /// File path: assets/images/light_splash_background_img.png
   AssetGenImage get lightSplashBackgroundImg =>
@@ -188,7 +201,9 @@ class $AssetsImagesGen {
   /// List of all assets
   List<dynamic> get values => [
     chattingAppLogoImg,
+    darkOnboardingBackgroundImg,
     darkSplashBackgroundImg,
+    lightOnboardingBackgroundImg,
     lightSplashBackgroundImg,
     onboardingPageFourBackgroundImg,
     onboardingPageOneBackgroundImg,

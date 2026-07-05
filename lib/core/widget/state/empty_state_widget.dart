@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:chatting_app/core/gen/assets.gen.dart';
+import 'package:flutter/material.dart';
 
 class EmptyStateWidget extends StatelessWidget {
   const EmptyStateWidget({super.key});

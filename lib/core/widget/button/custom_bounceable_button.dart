@@ -4,7 +4,6 @@ import 'package:chatting_app/core/resources/values_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bounceable/flutter_bounceable.dart';
 
-
 class CustomBounceableButton extends StatelessWidget {
   final VoidCallback? onTap;
   final double? width;

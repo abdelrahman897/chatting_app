@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:chatting_app/core/extensions/theme_extension.dart';
 import 'package:chatting_app/core/resources/values_manager.dart';
+import 'package:flutter/material.dart';
 
 class DrawerItem extends StatelessWidget {
   final String titleItem;

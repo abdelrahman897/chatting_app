@@ -16,12 +16,14 @@ abstract final class AppWidth {
   static double get w30 => 30.0.w;
   static double get w32 => 32.0.w;
   static double get w56 => 56.0.w;
+  static double get w60 => 60.0.w;
   static double get w80 => 80.0.w;
   static double get w83 => 83.0.w;
   static double get w100 => 100.0.w;
   static double get w165 => 165.0.w;
   static double get w200 => 200.0.w;
   static double get w250 => 250.0.w;
+  static double get w300 => 300.0.w;
 }
 
 abstract final class AppHeight {
@@ -42,6 +44,7 @@ abstract final class AppHeight {
   static double get h30 => 30.0.h;
   static double get h32 => 32.0.h;
   static double get h36 => 36.0.h;
+  static double get h40 => 40.0.h;
   static double get h45 => 45.0.h;
   static double get h48 => 48.0.h;
   static double get h50 => 50.0.h;
@@ -50,13 +53,17 @@ abstract final class AppHeight {
   static double get h60 => 60.0.h;
   static double get h64 => 64.0.h;
   static double get h80 => 80.0.h;
+  static double get h83 => 83.0.h;
   static double get h88 => 88.0.h;
   static double get h100 => 100.0.h;
+  static double get h120 => 120.0.h;
   static double get h130 => 130.0.h;
   static double get h150 => 150.0.h;
+  static double get h174 => 174.0.h;
   static double get h200 => 200.0.h;
   static double get h250 => 250.0.h;
   static double get h210 => 210.0.h;
+  static double get h300 => 300.0.h;
   static double get h320 => 320.0.h;
 }
 
@@ -74,6 +81,7 @@ abstract final class AppRadius {
   static double get r24 => 24.0.r;
   static double get r25 => 25.0.r;
   static double get r28 => 28.0.r;
+  static double get r30 => 30.0.r;
   static double get r100 => 100.0.r;
   static double get iconSmall => 16.0.r;
   static double get iconNormal => 24.0.r;

@@ -1,8 +1,18 @@
+import 'package:flutter/material.dart';
+
 abstract final class AppStrings {
   AppStrings._();
-  static const String appTitle = 'Chatting App';
+
   static const String splashTitle = "Stay Connected\nStay Chatting";
-  static const String versiontext =  "Version 1.1.0";
+  static const String versiontext = "Version 1.1.0";
+  static const String onboardingPageOneTitle = "Group Chatting";
+  static const String onboardingPageTwoTitle = "Video and Voice Calls";
+  static const String onboardingPageThrTitle = "Message Encryption";
+  static const String onboardingPageFouTitle = "Cross-Platform Compatibility";
+  static const String onboardingPageOneBody = "Connect with multiple members in\n group chats.";
+  static const String onboardingPageTwoBody = "Instantly connect via video and voice calls.";
+  static const String onboardingPageThrBody = "Ensure privacy with encrypted messages.";
+  static const String onboardingPageFouBody = "Access chats on any device seamlessly.";
   static const String delete = 'Delete';
   static const String addToCart = 'Add to Cart';
   static const String noRouteFound = 'No Route Found';
@@ -95,8 +105,18 @@ abstract final class AppStorageKeys {
   static const String onboardingCompleted = 'completed';
 }
 
+abstract final class DesignSize {
+  DesignSize._();
+  static const Size kDesignSize = Size(393, 852);
+}
+
 abstract final class AppConstants {
   AppConstants._();
+  static const String appTitle = 'Chatting App';
+  static const String skip = 'Skip';
+  static const String prev = 'Prev';
+  static const String next = 'Next';
+  static const String getStarted = "Get Started";
   static const String unauthorizedText = 'UNAUTHORIZED';
   static const String notFoundText = 'NOT_FOUND';
   static const String noInternetText = 'NO_INTERNET';
