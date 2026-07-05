@@ -16,7 +16,7 @@ abstract final class AppComponentThemes {
     CustomColorScheme colors,
     TextTheme textTheme,
   ) => AppBarTheme(
-    leadingWidth: AppWidth.w100,
+    leadingWidth: AppWidth.w8,
     backgroundColor: colors.primary,
     foregroundColor: colors.foreground,
     actionsPadding: EdgeInsets.symmetric(horizontal: AppWidth.w8),

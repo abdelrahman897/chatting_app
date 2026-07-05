@@ -1,3 +1,4 @@
+import 'package:chatting_app/features/onboarding/presentation/manager/onboarding_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:chatting_app/core/extensions/theme_extension.dart';
 import 'package:chatting_app/core/gen/assets.gen.dart';
@@ -5,6 +6,7 @@ import 'package:chatting_app/core/resources/color_manager.dart';
 import 'package:chatting_app/core/resources/constants_manager.dart';
 import 'package:chatting_app/core/resources/values_manager.dart';
 import 'package:chatting_app/core/routes_manager/routes.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -14,6 +16,7 @@ class SplashScreen extends StatefulWidget {
 }
 
 class _SplashScreenState extends State<SplashScreen> {
+  late final bool isCompleteOnboarding;
   @override
   void initState() {
     super.initState();
@@ -23,7 +26,12 @@ class _SplashScreenState extends State<SplashScreen> {
   Future<void> _navigateAfterDelay() async {
     await Future.delayed(const Duration(seconds: 4));
     if (!mounted) return;
-     Navigator.pushReplacementNamed(context, Routes.onboardingRoute);
+    isCompleteOnboarding = context.read<OnboardingCubit>().state.isComplete;
+    if (isCompleteOnboarding) {
+      Navigator.pushReplacementNamed(context, Routes.logInRoute);
+    } else {
+      Navigator.pushReplacementNamed(context, Routes.onboardingRoute);
+    }
   }
 
   @override
@@ -42,7 +50,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 height: AppHeight.h80,
               ),
               Text(
-                AppStrings.appTitle,
+                AppConstants.appTitle,
                 style: context.textTheme.headlineLarge?.copyWith(
                   color: ColorManager.darkBlue,
                 ),
@@ -50,15 +58,15 @@ class _SplashScreenState extends State<SplashScreen> {
             ],
           ),
           SizedBox(
-            height: AppHeight.h200,
+            height: AppHeight.h300,
             child: Stack(
               alignment: Alignment.center,
               children: [
                 Assets.icons.splashLogoIcn.svg(
-                  height: AppHeight.h200,
-                  width: AppWidth.w200,
+                  height: AppHeight.h300,
+                  width: AppWidth.w300,
                 ),
-                 Text(
+                Text(
                   AppStrings.splashTitle,
                   style: context.textTheme.titleMedium?.copyWith(
                     color: context.customColorScheme.button,

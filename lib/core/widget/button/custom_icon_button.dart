@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:chatting_app/core/resources/color_manager.dart';
 import 'package:chatting_app/core/resources/values_manager.dart';
+import 'package:flutter/material.dart';
 
 class CustomIconButton extends StatelessWidget {
   final VoidCallback? onPressed;
@@ -20,11 +20,10 @@ class CustomIconButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return IconButton.outlined(
+    return IconButton(
       onPressed: onPressed,
       color: outLineColor ?? ColorManager.white,
-      iconSize: iconSize ?? AppRadius.r24,
-      icon: Icon(iconData, color: iconColor ?? ColorManager.white),
+      icon: Icon(iconData, color: iconColor ?? ColorManager.white , size: iconSize ?? AppRadius.r24,),
     );
   }
 }

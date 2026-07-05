@@ -1,8 +1,9 @@
-import 'package:flutter/material.dart';
 import 'package:chatting_app/core/extensions/app_localization.dart';
+import 'package:chatting_app/core/extensions/padding_extension.dart';
 import 'package:chatting_app/core/extensions/theme_extension.dart';
 import 'package:chatting_app/core/resources/values_manager.dart';
 import 'package:chatting_app/core/widget/button/custom_elevated_button.dart';
+import 'package:flutter/material.dart';
 
 class FailureStateWidget extends StatelessWidget {
   final String failureMessage;
@@ -32,7 +33,7 @@ class FailureStateWidget extends StatelessWidget {
                 color: context.customColorScheme.primary,
               ),
             ),
-          ),
+          ).setHorizontalPaddingOnWidget(AppWidth.w16),
         ],
       ),
     );

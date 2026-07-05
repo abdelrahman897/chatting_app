@@ -1,5 +1,3 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:chatting_app/core/cubit/language/language_cubit.dart';
 import 'package:chatting_app/core/cubit/language/language_state.dart';
 import 'package:chatting_app/core/cubit/theme/theme_cubit.dart';
@@ -13,6 +11,8 @@ import 'package:chatting_app/core/resources/constants_manager.dart';
 import 'package:chatting_app/core/resources/values_manager.dart';
 import 'package:chatting_app/core/widget/drawer/sub_widget/custom_dropdown_menu.dart';
 import 'package:chatting_app/core/widget/drawer/sub_widget/drawer_item.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
 class CustomDrawer extends StatelessWidget {
   final String title;
@@ -52,11 +52,11 @@ class CustomDrawer extends StatelessWidget {
                   },
                   items: [
                     DropdownMenuEntry(
-                      value: ThemeMode.dark,
+                      value: ThemeMode.light,
                       label: context.appLocalization.light,
                     ),
                     DropdownMenuEntry(
-                      value: ThemeMode.light,
+                      value: ThemeMode.dark,
                       label: context.appLocalization.dark,
                     ),
                   ],
@@ -101,4 +101,3 @@ class CustomDrawer extends StatelessWidget {
     );
   }
 }
-

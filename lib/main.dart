@@ -45,7 +45,7 @@ class MyApp extends StatelessWidget {
         BlocProvider(create: (_) => getIt<LanguageCubit>()),
       ],
       child: ScreenUtilInit(
-        designSize: const Size(360, 690),
+        designSize: DesignSize.kDesignSize,
         minTextAdapt: true,
         splitScreenMode: true,
         builder: (context, child) {
@@ -57,7 +57,7 @@ class MyApp extends StatelessWidget {
                 builder: (context, languageState) {
                   return MaterialApp(
                     debugShowCheckedModeBanner: false,
-                    title: AppStrings.appTitle,
+                    title: AppConstants.appTitle,
                     themeMode: themeState.themeMode,
                     theme: ThemeManager.light(),
                     darkTheme: ThemeManager.dark(),
