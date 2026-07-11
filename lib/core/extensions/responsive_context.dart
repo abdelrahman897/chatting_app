@@ -1,7 +1,6 @@
 import 'package:chatting_app/core/responsive/device_type.dart';
 import 'package:flutter/material.dart';
 
-
 extension ResponsiveContext on BuildContext {
   DeviceType get deviceType =>
       DeviceType.fromWidth(MediaQuery.sizeOf(this).width);

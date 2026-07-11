@@ -1,9 +1,5 @@
-
-
-
 import 'package:chatting_app/core/resources/constants_manager.dart';
 import 'package:intl/intl.dart';
-
 import 'package:timeago/timeago.dart' as timeago;
 
 abstract final class DateFormatter {

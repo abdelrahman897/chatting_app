@@ -15,11 +15,13 @@ abstract final class AppWidth {
   static double get w25 => 25.0.w;
   static double get w30 => 30.0.w;
   static double get w32 => 32.0.w;
+  static double get w48 => 48.0.w;
   static double get w56 => 56.0.w;
   static double get w60 => 60.0.w;
   static double get w80 => 80.0.w;
   static double get w83 => 83.0.w;
   static double get w100 => 100.0.w;
+  static double get w160 => 160.0.w;
   static double get w165 => 165.0.w;
   static double get w200 => 200.0.w;
   static double get w250 => 250.0.w;
@@ -50,6 +52,7 @@ abstract final class AppHeight {
   static double get h50 => 50.0.h;
   static double get h52 => 52.0.h;
   static double get h55 => 55.0.h;
+  static double get h56 => 56.0.h;
   static double get h60 => 60.0.h;
   static double get h64 => 64.0.h;
   static double get h80 => 80.0.h;

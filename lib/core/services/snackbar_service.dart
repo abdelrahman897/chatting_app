@@ -1,13 +1,12 @@
+// ignore_for_file: public_member_api_docs, sort_constructors_first
 import 'package:bot_toast/bot_toast.dart';
+import 'package:chatting_app/core/resources/color_manager.dart';
+import 'package:chatting_app/core/resources/values_manager.dart';
 import 'package:chatting_app/core/extensions/padding_extension.dart';
 import 'package:chatting_app/core/extensions/theme_extension.dart';
 import 'package:chatting_app/core/gen/assets.gen.dart';
-import 'package:chatting_app/core/resources/color_manager.dart';
-import 'package:chatting_app/core/resources/values_manager.dart';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-
 
 enum _ToastType {
   success,

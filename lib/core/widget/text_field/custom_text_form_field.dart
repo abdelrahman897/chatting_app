@@ -1,5 +1,6 @@
 import 'package:chatting_app/core/extensions/padding_extension.dart';
 import 'package:chatting_app/core/extensions/theme_extension.dart';
+import 'package:chatting_app/core/resources/constants_manager.dart';
 import 'package:chatting_app/core/resources/values_manager.dart';
 import 'package:flutter/material.dart';
 
@@ -44,6 +45,7 @@ class CustomTextFormField extends StatelessWidget {
       style: context.textTheme.bodyLarge?.copyWith(
         color: context.customColorScheme.secondaryText,
       ),
+      obscuringCharacter: AppStrings.obscureCharacter,
       cursorColor: context.customColorScheme.button,
       obscureText: isObscured,
       maxLines: isObscured ? 1 : maxLines,

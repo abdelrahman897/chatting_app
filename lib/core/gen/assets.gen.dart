@@ -73,6 +73,13 @@ class $AssetsIconsGen {
   /// File path: assets/icons/error_icn.svg
   SvgGenImage get errorIcn => const SvgGenImage('assets/icons/error_icn.svg');
 
+  /// File path: assets/icons/facebook_icn.svg
+  SvgGenImage get facebookIcn =>
+      const SvgGenImage('assets/icons/facebook_icn.svg');
+
+  /// File path: assets/icons/github_icn.svg
+  SvgGenImage get githubIcn => const SvgGenImage('assets/icons/github_icn.svg');
+
   /// File path: assets/icons/google_icn.svg
   SvgGenImage get googleIcn => const SvgGenImage('assets/icons/google_icn.svg');
 
@@ -137,6 +144,8 @@ class $AssetsIconsGen {
     editIcn,
     emailIcn,
     errorIcn,
+    facebookIcn,
+    githubIcn,
     googleIcn,
     heartFilledIcn,
     heartIcn,

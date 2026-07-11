@@ -4,7 +4,7 @@ import 'package:chatting_app/core/resources/font_manager.dart';
 import 'package:chatting_app/core/resources/values_manager.dart';
 import 'package:chatting_app/core/theme/custom_color_scheme.dart';
 import 'package:flutter/material.dart';
-
+import 'package:pinput/pinput.dart';
 
 /// Component-level theme overrides.
 abstract final class AppComponentThemes {
@@ -74,35 +74,25 @@ abstract final class AppComponentThemes {
     CustomColorScheme colors,
     TextTheme textTheme,
   ) => InputDecorationTheme(
-    filled: true,
-    fillColor: colors.filledTextForm,
-    contentPadding: EdgeInsets.symmetric(
-      horizontal: AppWidth.w16,
-      vertical: AppHeight.h16,
+    contentPadding: EdgeInsets.only(bottom: AppWidth.w8),
+    border: UnderlineInputBorder(
+      borderSide: BorderSide(width: 1.5, color: colors.outLine),
     ),
-    border: OutlineInputBorder(
-      borderRadius: BorderRadius.all(Radius.circular(AppRadius.r16)),
-      borderSide: BorderSide.none,
+    enabledBorder: UnderlineInputBorder(
+      borderSide: BorderSide(width: 1.5, color: colors.outLine),
     ),
-    enabledBorder: OutlineInputBorder(
-      borderRadius: BorderRadius.all(Radius.circular(AppRadius.r16)),
-      borderSide: BorderSide(color: colors.outLine),
+    focusedBorder: UnderlineInputBorder(
+      borderSide: BorderSide(width: 1.5, color: colors.button),
     ),
-    focusedBorder: OutlineInputBorder(
-      borderRadius: BorderRadius.all(Radius.circular(AppRadius.r16)),
-      borderSide: BorderSide(color: colors.outLine, width: 2),
+    errorBorder: UnderlineInputBorder(
+      borderSide: BorderSide(width: 1.5, color: ColorManager.red),
     ),
-    errorBorder: OutlineInputBorder(
-      borderRadius: BorderRadius.all(Radius.circular(AppRadius.r16)),
-      borderSide: BorderSide(color: ColorManager.red),
-    ),
-    focusedErrorBorder: OutlineInputBorder(
-      borderRadius: BorderRadius.all(Radius.circular(AppRadius.r16)),
+    focusedErrorBorder: UnderlineInputBorder(
       borderSide: BorderSide(color: ColorManager.red, width: 2),
     ),
-    labelStyle: textTheme.bodyMedium,
-    hintStyle: textTheme.bodyMedium?.copyWith(color: ColorManager.grey),
-    errorStyle: textTheme.labelSmall?.copyWith(color: ColorManager.red),
+    labelStyle: textTheme.bodyLarge?.copyWith(color: colors.secondaryText),
+    hintStyle: textTheme.bodyLarge,
+    errorStyle: textTheme.labelMedium?.copyWith(color: ColorManager.red),
   );
 
   // Card
@@ -134,7 +124,7 @@ abstract final class AppComponentThemes {
 
   // Divider
   static DividerThemeData dividerTheme(CustomColorScheme colors) =>
-      DividerThemeData(color: ColorManager.grey, thickness: 1.3);
+      DividerThemeData(color: ColorManager.lightWhite, thickness: 1);
 
   // SnackBar
   static SnackBarThemeData snackBarTheme(
@@ -180,4 +170,29 @@ abstract final class AppComponentThemes {
   static ProgressIndicatorThemeData progressIndicatorTheme(
     CustomColorScheme colors,
   ) => ProgressIndicatorThemeData(color: colors.button);
+
+  static PinTheme defaultPinTheme(
+    CustomColorScheme colors,
+    TextTheme textTheme,
+  ) => PinTheme(
+    width: AppWidth.w56,
+    height: AppHeight.h60,
+    textStyle: textTheme.titleMedium,
+    decoration: BoxDecoration(
+      color: ColorManager.grey,
+      borderRadius: BorderRadius.circular(AppRadius.r12),
+      border: Border.all(color: colors.secondaryText, width: 1.5),
+    ),
+  );
+  static PinTheme focusedPinTheme(CustomColorScheme colors, PinTheme baseTheme) =>
+      baseTheme.copyDecorationWith(
+        color: colors.primary,
+        borderRadius: BorderRadius.circular(AppRadius.r12),
+        border: Border.all(color: colors.button, width: 2),
+      );
+      static PinTheme erroredPinTheme(PinTheme baseTheme) =>
+      baseTheme.copyDecorationWith(
+        borderRadius: BorderRadius.circular(AppRadius.r12),
+        border: Border.all(color: ColorManager.red, width: 1.5),
+      );
 }
