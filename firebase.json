@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "chatting-app-30d",
+          "appId": "1:200760733031:android:aa5b292d5a188f351ed3c2",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "chatting-app-30d",
+          "configurations": {
+            "android": "1:200760733031:android:aa5b292d5a188f351ed3c2",
+            "ios": "1:200760733031:ios:6cf71d8da99422c81ed3c2",
+            "macos": "1:200760733031:ios:6cf71d8da99422c81ed3c2",
+            "web": "1:200760733031:web:1d3c496d4e23f5441ed3c2",
+            "windows": "1:200760733031:web:82f569294f6a1b311ed3c2"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

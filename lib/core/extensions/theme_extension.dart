@@ -1,7 +1,6 @@
 import 'package:chatting_app/core/theme/custom_color_scheme.dart';
 import 'package:flutter/material.dart';
 
-
 extension AppTheme on BuildContext {
   // shortcut: colorScheme
   CustomColorScheme get customColorScheme =>

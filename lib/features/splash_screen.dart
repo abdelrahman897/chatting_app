@@ -1,3 +1,4 @@
+import 'package:chatting_app/features/authentication/presentation/manager/authentication_bloc.dart';
 import 'package:chatting_app/features/onboarding/presentation/manager/onboarding_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:chatting_app/core/extensions/theme_extension.dart';
@@ -17,6 +18,7 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen> {
   late final bool isCompleteOnboarding;
+  late final bool isLogin;
   @override
   void initState() {
     super.initState();
@@ -27,7 +29,10 @@ class _SplashScreenState extends State<SplashScreen> {
     await Future.delayed(const Duration(seconds: 4));
     if (!mounted) return;
     isCompleteOnboarding = context.read<OnboardingCubit>().state.isComplete;
-    if (isCompleteOnboarding) {
+    isLogin = context.read<AuthenticationBloc>().isSignIn;
+    if (isLogin) {
+      Navigator.pushReplacementNamed(context, Routes.mainLayoutRoute);
+    }else if(isCompleteOnboarding) {
       Navigator.pushReplacementNamed(context, Routes.logInRoute);
     } else {
       Navigator.pushReplacementNamed(context, Routes.onboardingRoute);

@@ -1,5 +1,3 @@
-
-
 import 'package:chatting_app/core/resources/constants_manager.dart';
 import 'package:chatting_app/core/utils/date_formatter.dart';
 

@@ -48,7 +48,7 @@ abstract final class ThemeManager {
 
       snackBarTheme: AppComponentThemes.snackBarTheme(colors, textTheme),
       dialogTheme: AppComponentThemes.dialogTheme(colors, textTheme),
-
+      
       floatingActionButtonTheme: AppComponentThemes.fabTheme(colors),
       progressIndicatorTheme: AppComponentThemes.progressIndicatorTheme(colors),
     );

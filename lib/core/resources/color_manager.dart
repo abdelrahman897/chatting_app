@@ -10,13 +10,14 @@ abstract final class ColorManager {
   static const Color tealBlue = Color(0xFF03A9F4);
   static const Color petrolBlue = Color(0xFF1B526B);
   static const Color skyBlue = Color(0xFFA7E4FF);
+  static const Color aliceBlue = Color(0xFFECF9FF);
   static const Color blueGray = Color(0xFF686A8A);
   static const Color iceBlue = Color(0xFF7FD7FF);
   static const Color white = Color(0xFFFFFFFF);
-  static const Color lightWhite = Color(0xFFF4F7FF);
+  static const Color lightWhite = Color(0xFFF3F6F6);
   static const Color black = Color(0xFF292929);
   static const Color lightBlack = Color(0xFF1E1E1E);
-  static const Color grey = Color(0xFFADADAD);
+  static const Color grey = Color(0xFF797C7B);
   static const Color transparent = Colors.transparent;
   static const Color red = Color(0xFFE61F34);
   static const Color darkRed = Color(0xFFBB3219);
@@ -29,14 +30,14 @@ abstract final class LightColors {
   LightColors._();
   static const Color primary = ColorManager.white;
   static const Color bottom = ColorManager.blue;
-  static const Color button = ColorManager.tealBlue;
+  static const Color button = ColorManager.lightBlue;
   static const Color onButton = ColorManager.white;
   static const Color primaryText = ColorManager.blue;
-  static const Color secondaryText = ColorManager.white;
+  static const Color secondaryText = ColorManager.black;
   static const Color filledTextForm = ColorManager.white;
   static const Color foreground = ColorManager.blue;
-  static const Color hintText = ColorManager.lightBlack;
-  static const Color outLine = ColorManager.lightBlack;
+  static const Color hintText = ColorManager.grey;
+  static const Color outLine = ColorManager.grey;
   static const Color icon = ColorManager.white;
   static const Color container = ColorManager.skyBlue;
 }
@@ -49,11 +50,11 @@ abstract final class DarkColors {
   static const Color foreground = ColorManager.white;
   static const Color bottun = ColorManager.tealBlue;
   static const Color filledTextForm = ColorManager.lightBlack;
-  static const Color onButton = ColorManager.white;
+  static const Color onButton = ColorManager.black;
   static const Color primaryText = ColorManager.lightBlue;
-  static const Color secondaryText = ColorManager.black;
-  static const Color hintText = ColorManager.lightBlack;
-  static const Color outLine = ColorManager.lightBlack;
+  static const Color secondaryText = ColorManager.white;
+  static const Color hintText = ColorManager.grey;
+  static const Color outLine = ColorManager.white;
   static const Color icon = ColorManager.white;
   static const Color container = ColorManager.skyBlue;
 }

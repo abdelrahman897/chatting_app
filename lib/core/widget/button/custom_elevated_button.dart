@@ -28,7 +28,7 @@ class CustomElevatedButton extends StatelessWidget {
     return ElevatedButton(
       onPressed: onTap,
       style: ElevatedButton.styleFrom(
-        minimumSize: Size(width ?? double.infinity, height ?? 48),
+        minimumSize: Size(width ?? double.infinity, height ?? AppHeight.h48),
         backgroundColor: backgroundColor ?? context.customColorScheme.button,
         overlayColor: ColorManager.transparent,
         shape: RoundedRectangleBorder(
